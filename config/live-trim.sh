@@ -167,6 +167,7 @@ KEEP_RELEASE=(
     '^(i915|amdgpu|radeon|nouveau|qxl)'                                # GPU accel
     '^(iwlwifi|iwlmei)'                                                # Intel WiFi
     '^(e1000e|e1000|e100|igb|igc|r8169|tg3|alx)'                       # wired NICs
+    '^(realtek|marvell|broadcom|broadcom_phy|mii|phylink|libphy)'        # PHY drivers for wired NICs
     '^(r8152|ax88179_178a|usblp)'                                      # USB NICs + printer
     '^(kvm|kvm_intel|kvm_amd|irqbypass|virtio[a-z0-9_]*|vfio[a-z0-9_]*)'
 )
